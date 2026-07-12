@@ -167,22 +167,7 @@ Run the Streamlit application:
 streamlit run app.py
 ```
 
----
 
-## 📁 Project Structure
-
-```
-Sales_Forecasting_Dashboard/
-│
-├── app.py
-├── analysis.ipynb
-├── train.csv
-├── requirements.txt
-├── README.md
-└── summary.pdf
-```
-
----
 
 ## 👤 Author
 
